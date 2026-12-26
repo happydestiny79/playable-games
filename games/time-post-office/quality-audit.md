@@ -1,0 +1,34 @@
+# Quality audit — The Chronical Post Office v0.1
+
+Vertical slice: one job, one core loop, one museum exhibit. Built and smoke-tested in a real browser at desktop and phone viewports.
+
+## Gates
+
+- Gate 0 — Minimum playable: **pass**. Fresh start → letter → three sources → letter → museum label → sealed exhibit. No dead ends observed.
+- Gate 1 — Vertical slice: **pass**. Title, onboarding, core loop, progression, feedback, persistence, and a completion screen are present.
+- Gate 2 — Commercial hardening: **partial**. Core flow is stable, but audio/visual polish, real-device testing, and a full accessibility audit are not complete. This is not a commercial-readiness claim.
+
+## 10-dimension rubric (0–10)
+
+| Dimension | Score | Notes |
+|---|---:|---|
+| Playability | 8 | Complete loop; clear next actions; retry on source questions. |
+| Scope tightness | 9 | One job, one loop, no feature creep. |
+| Satisfying feel | 7 | Stamp/feedback states and a museum payoff; no custom audio or animation pass yet. |
+| Visual/audio quality | 7 | Cohesive vintage palette and inline SVG scenes; browser speech only. |
+| Performance | 9 | Static files, no heavy runtime; not instrumented on low-end devices. |
+| Bug-free/stability | 8 | Main flow tested; some edge cases (long text, storage unavailable) not exhaustively tested. |
+| Progression/retention | 8 | Clear job, collectible exhibit, and a "play again" path; one job only. |
+| Accessibility/controls | 8 | Semantic headings, keyboard buttons, focus management, text-size control, reduced motion; full audit still needed. |
+| Technical debt/maintainability | 8 | Small static codebase; content and logic are in one JS file, which is fine for one job but needs splitting as content grows. |
+| Commercial readiness signals | 5 | Prototype/vertical slice; no monetization, store, or teacher/admin surface. |
+
+**Average:** 7.6. No dimension below 5. Gate 2 is not claimed.
+
+## Test log
+
+- Local build: desktop flow passed, including a deliberately wrong source answer and retry.
+- Phone viewport (390×844): title, letter, source, writing, museum, and completion screens rendered without horizontal overflow.
+- Live GitHub Pages build: title and start flow loaded successfully.
+- Reload after completion: completion state persisted.
+- Known limits: no recorded audio, no real-device pass, no full screen-reader/accessibility audit, and the writing checks are simple keyword/pattern checks.
