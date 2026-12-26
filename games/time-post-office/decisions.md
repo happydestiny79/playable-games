@@ -28,11 +28,16 @@
 - Mobile-first layout, keyboard access, focus management, text-size control, and reduced-motion support.
 - Read-aloud uses the browser's speech synthesis for the letter only; recorded narration is a later polish item.
 
+## Visual direction
+
+- Bright storybook palette with rounded cards, strong inline SVG scenes, and a completion seal; no stock assets.
+- Keep the illustration style consistent across future jobs so the game feels like one world.
+
 ## Deliberately not in this slice
 
 - More historical eras or grade bands.
 - A teacher dashboard, accounts, or standards-reporting.
-- Full audio narration, original music, or a polished illustration set beyond the inline SVG scenes.
+- Full audio narration, original music, or a large custom illustration set beyond the inline SVG scenes.
 - Branching narrative or a large content library.
 
 ## Next logical steps
