@@ -13,103 +13,160 @@
   const LETTER_TEXT = LETTER_PARAGRAPHS.join(' ');
 
   const MAILBOX_SVG = `
-    <svg viewBox="0 0 640 360" role="img" aria-labelledby="mailboxTitle mailboxDesc">
-      <title id="mailboxTitle">A vintage mailbox with a clock face</title>
-      <desc id="mailboxDesc">A red postbox with a brass clock on the front, standing on a dark ground.</desc>
-      <rect width="640" height="360" fill="#152a35"/>
-      <circle cx="500" cy="80" r="70" fill="#c79b45" opacity="0.12"/>
-      <circle cx="140" cy="290" r="90" fill="#c79b45" opacity="0.06"/>
-      <path d="M0 320h640v40H0z" fill="#0b1720"/>
-      <path d="M190 135h260l-38 145h-184z" fill="#b84b36" stroke="#0b1720" stroke-width="6" stroke-linejoin="round"/>
-      <path d="M165 135h310l-30 45H195z" fill="#8f3525" stroke="#0b1720" stroke-width="6" stroke-linejoin="round"/>
-      <circle cx="320" cy="215" r="42" fill="#f6ecdb" stroke="#0b1720" stroke-width="6"/>
-      <circle cx="320" cy="215" r="31" fill="#fffaf0" stroke="#8f6a2f" stroke-width="3"/>
-      <path d="M320 215V188M320 215l18 10" fill="none" stroke="#17252f" stroke-width="5" stroke-linecap="round"/>
-      <path d="M450 190v-55" stroke="#0b1720" stroke-width="8" stroke-linecap="round"/>
-      <path d="M450 142h62l18 18-18 18H450z" fill="#f0c46a" stroke="#0b1720" stroke-width="4" stroke-linejoin="round"/>
-      <rect x="238" y="235" width="164" height="92" rx="6" fill="#f6ecdb" transform="rotate(-4 320 281)"/>
-      <path d="M244 240l76 52 76-52" fill="none" stroke="#17252f" stroke-width="5" stroke-linejoin="round"/>
-      <path d="M0 320h640" stroke="#c79b45" stroke-width="3" opacity="0.4"/>
+    <svg viewBox="0 0 640 420" role="img" aria-labelledby="mailboxTitle mailboxDesc">
+      <title id="mailboxTitle">A bright storybook mailbox with a clock face</title>
+      <desc id="mailboxDesc">A red mailbox with a clock face stands on green hills under a blue sky with a sun and clouds. A paper letter rests in front of it.</desc>
+      <rect width="640" height="420" fill="#9fe3f7"/>
+      <circle cx="545" cy="95" r="82" fill="#ffd166" opacity="0.28"/>
+      <circle cx="545" cy="95" r="56" fill="#ffd166"/>
+      <g fill="#ffffff" opacity="0.96">
+        <ellipse cx="120" cy="110" rx="64" ry="30"/>
+        <ellipse cx="174" cy="100" rx="46" ry="26"/>
+        <ellipse cx="76" cy="104" rx="40" ry="22"/>
+        <ellipse cx="430" cy="165" rx="54" ry="24"/>
+        <ellipse cx="474" cy="156" rx="36" ry="20"/>
+      </g>
+      <path d="M0 320q120-70 260 0t260-20v120H0z" fill="#8ed081"/>
+      <path d="M0 355q160-55 340 0t300-10v105H0z" fill="#6cc47a"/>
+      <path d="M0 382h640M0 398h640" stroke="#b9a58a" stroke-width="8"/>
+      <g>
+        <path d="M190 180h260l-34 160h-192z" fill="#ef476f" stroke="#102a43" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M160 180h320l-36 52H196z" fill="#c92f52" stroke="#102a43" stroke-width="6" stroke-linejoin="round"/>
+        <circle cx="320" cy="265" r="52" fill="#fff7e6" stroke="#102a43" stroke-width="6"/>
+        <circle cx="320" cy="265" r="38" fill="#ffffff" stroke="#8f6a2f" stroke-width="4"/>
+        <path d="M320 265V232m0 33l30 16" fill="none" stroke="#102a43" stroke-width="6" stroke-linecap="round"/>
+        <path d="M470 240v-70" stroke="#102a43" stroke-width="8" stroke-linecap="round"/>
+        <path d="M470 176h66l20 22-20 22H470z" fill="#ffd166" stroke="#102a43" stroke-width="4" stroke-linejoin="round"/>
+        <rect x="250" y="220" width="140" height="86" rx="6" fill="#fff7e6" transform="rotate(-4 320 263)"/>
+        <path d="M262 228l78 58 78-58" fill="none" stroke="#102a43" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+      <path d="M430 90q10-10 20 0t20 0" fill="none" stroke="#102a43" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="90" cy="340" r="9" fill="#ff8fa3"/>
+      <circle cx="112" cy="350" r="6" fill="#ffd166"/>
+      <circle cx="560" cy="350" r="9" fill="#ff8fa3"/>
+      <circle cx="582" cy="360" r="6" fill="#ffd166"/>
     </svg>`;
 
   const PIP_SVG = `
-    <svg viewBox="0 0 220 240" role="img" aria-labelledby="pipTitle pipDesc">
+    <svg viewBox="0 0 240 260" role="img" aria-labelledby="pipTitle pipDesc">
       <title id="pipTitle">Pip, a clockwork pocket watch</title>
-      <desc id="pipDesc">A cream pocket watch with a smiling face, brass hands, and small side buttons.</desc>
-      <path d="M110 42c0-22 24-22 24-8" fill="none" stroke="#17252f" stroke-width="6" stroke-linecap="round"/>
-      <rect x="94" y="18" width="32" height="22" rx="7" fill="#c79b45" stroke="#17252f" stroke-width="5"/>
-      <circle cx="110" cy="132" r="86" fill="#f6ecdb" stroke="#17252f" stroke-width="8"/>
-      <circle cx="110" cy="132" r="69" fill="#fffaf0"/>
-      <path d="M110 132V92M110 132l32 16" fill="none" stroke="#17252f" stroke-width="7" stroke-linecap="round"/>
-      <circle cx="110" cy="132" r="8" fill="#b84b36"/>
-      <circle cx="86" cy="122" r="9" fill="#17252f"/>
-      <circle cx="134" cy="122" r="9" fill="#17252f"/>
-      <path d="M90 154c10 14 26 14 36 0" fill="none" stroke="#17252f" stroke-width="6" stroke-linecap="round"/>
-      <circle cx="66" cy="190" r="10" fill="#c79b45" stroke="#17252f" stroke-width="4"/>
-      <circle cx="154" cy="190" r="10" fill="#c79b45" stroke="#17252f" stroke-width="4"/>
+      <desc id="pipDesc">A teal pocket watch with a gold crown, cream face, friendly eyes and smile, and a small coral scarf.</desc>
+      <path d="M120 52c0-24 26-24 26-10" fill="none" stroke="#102a43" stroke-width="6" stroke-linecap="round"/>
+      <rect x="102" y="20" width="36" height="24" rx="8" fill="#ffd166" stroke="#102a43" stroke-width="5"/>
+      <circle cx="120" cy="145" r="92" fill="#0b8f83" stroke="#102a43" stroke-width="8"/>
+      <circle cx="120" cy="145" r="74" fill="#fff7e6"/>
+      <circle cx="120" cy="145" r="66" fill="#ffffff" stroke="#8f6a2f" stroke-width="3"/>
+      <path d="M120 145V104m0 41l34 18" fill="none" stroke="#102a43" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="120" cy="145" r="9" fill="#ef476f"/>
+      <circle cx="94" cy="134" r="10" fill="#102a43"/>
+      <circle cx="146" cy="134" r="10" fill="#102a43"/>
+      <path d="M98 168c12 16 32 16 44 0" fill="none" stroke="#102a43" stroke-width="6" stroke-linecap="round"/>
+      <path d="M70 205c6-18 20-26 34-26s28 8 34 26" fill="#ef476f" stroke="#102a43" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="78" cy="214" r="10" fill="#ffd166" stroke="#102a43" stroke-width="3"/>
+      <circle cx="162" cy="214" r="10" fill="#ffd166" stroke="#102a43" stroke-width="3"/>
     </svg>`;
 
   const TRAIN_SVG = `
-    <svg viewBox="0 0 640 360" role="img" aria-labelledby="trainTitle trainDesc">
-      <title id="trainTitle">A steam train at a wooden depot</title>
-      <desc id="trainDesc">An illustration of a black steam train with a tall smoke stack waiting at a wooden station platform under a bright sky.</desc>
-      <rect width="640" height="360" fill="#e9dcc3"/>
-      <circle cx="520" cy="80" r="46" fill="#f0c46a" opacity="0.75"/>
-      <path d="M0 250h640v110H0z" fill="#b9a58a"/>
-      <path d="M70 250V150h200v100z" fill="#8b5e3c"/>
-      <path d="M60 150h220l-30-40H90z" fill="#6b452c"/>
-      <rect x="110" y="170" width="55" height="45" fill="#f6e7c8"/>
-      <rect x="190" y="170" width="55" height="45" fill="#f6e7c8"/>
-      <rect x="140" y="140" width="6" height="22" fill="#4a2f1f"/>
-      <rect x="70" y="240" width="240" height="14" fill="#c9a77c"/>
-      <rect x="320" y="190" width="220" height="80" rx="10" fill="#2f3b45"/>
-      <rect x="350" y="155" width="140" height="50" rx="8" fill="#3d4b56"/>
-      <rect x="370" y="165" width="100" height="30" rx="4" fill="#f6e7c8" opacity="0.9"/>
-      <circle cx="370" cy="275" r="28" fill="#1b252b"/>
-      <circle cx="500" cy="275" r="28" fill="#1b252b"/>
-      <circle cx="370" cy="275" r="10" fill="#b9a58a"/>
-      <circle cx="500" cy="275" r="10" fill="#b9a58a"/>
-      <path d="M480 150q-20-40 0-70q20-30 0-60" fill="none" stroke="#f6e7c8" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
-      <path d="M280 300h360M280 320h360" stroke="#6b5f4f" stroke-width="6"/>
-      <circle cx="230" cy="215" r="12" fill="#d9a06b"/>
-      <rect x="218" y="228" width="24" height="40" rx="8" fill="#2f6b8a"/>
+    <svg viewBox="0 0 640 400" role="img" aria-labelledby="trainTitle trainDesc">
+      <title id="trainTitle">A colorful steam train at a wooden depot</title>
+      <desc id="trainDesc">A red steam train and a blue passenger car wait at a wooden depot on a green hill under a bright sky.</desc>
+      <rect width="640" height="400" fill="#9fe3f7"/>
+      <circle cx="555" cy="85" r="72" fill="#ffd166" opacity="0.3"/>
+      <circle cx="555" cy="85" r="46" fill="#ffd166"/>
+      <g fill="#ffffff" opacity="0.96">
+        <ellipse cx="120" cy="100" rx="64" ry="28"/>
+        <ellipse cx="172" cy="92" rx="44" ry="24"/>
+        <ellipse cx="76" cy="95" rx="38" ry="20"/>
+        <ellipse cx="430" cy="140" rx="48" ry="20"/>
+      </g>
+      <path d="M0 285q140-75 320 0t320-5v120H0z" fill="#8ed081"/>
+      <path d="M0 325q170-55 360 0t280-10v110H0z" fill="#6cc47a"/>
+      <path d="M55 260V165h210v95z" fill="#8b5e3c" stroke="#102a43" stroke-width="5"/>
+      <path d="M42 165h235l-35-55H77z" fill="#6b452c" stroke="#102a43" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="95" y="190" width="55" height="45" fill="#fff7e6" stroke="#102a43" stroke-width="3"/>
+      <rect x="175" y="190" width="55" height="45" fill="#fff7e6" stroke="#102a43" stroke-width="3"/>
+      <circle cx="225" cy="235" r="18" fill="#ffd166" stroke="#102a43" stroke-width="3"/>
+      <path d="M225 235v-10m0 8l10 6" fill="none" stroke="#102a43" stroke-width="3" stroke-linecap="round"/>
+      <rect x="55" y="250" width="310" height="16" fill="#c9a77c" stroke="#102a43" stroke-width="3"/>
+      <circle cx="285" cy="225" r="14" fill="#d9a06b"/>
+      <rect x="271" y="240" width="28" height="42" rx="10" fill="#118ab2" stroke="#102a43" stroke-width="3"/>
+      <path d="M271 250h-18m40 0h18" stroke="#102a43" stroke-width="4" stroke-linecap="round"/>
+      <rect x="285" y="210" width="165" height="75" rx="10" fill="#118ab2" stroke="#102a43" stroke-width="5"/>
+      <rect x="305" y="228" width="32" height="28" rx="4" fill="#fff7e6" stroke="#102a43" stroke-width="3"/>
+      <rect x="347" y="228" width="32" height="28" rx="4" fill="#fff7e6" stroke="#102a43" stroke-width="3"/>
+      <rect x="389" y="228" width="32" height="28" rx="4" fill="#fff7e6" stroke="#102a43" stroke-width="3"/>
+      <rect x="455" y="190" width="165" height="100" rx="12" fill="#ef476f" stroke="#102a43" stroke-width="5"/>
+      <rect x="480" y="160" width="42" height="45" rx="6" fill="#c92f52" stroke="#102a43" stroke-width="4"/>
+      <rect x="500" y="205" width="70" height="34" rx="6" fill="#fff7e6" stroke="#102a43" stroke-width="3"/>
+      <rect x="575" y="205" width="30" height="34" rx="6" fill="#fff7e6" stroke="#102a43" stroke-width="3"/>
+      <path d="M455 245h-35l-18 28h88z" fill="#c92f52" stroke="#102a43" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="330" cy="292" r="26" fill="#102a43"/>
+      <circle cx="380" cy="292" r="26" fill="#102a43"/>
+      <circle cx="500" cy="300" r="28" fill="#102a43"/>
+      <circle cx="565" cy="300" r="28" fill="#102a43"/>
+      <circle cx="330" cy="292" r="10" fill="#ffd166"/>
+      <circle cx="380" cy="292" r="10" fill="#ffd166"/>
+      <circle cx="500" cy="300" r="10" fill="#ffd166"/>
+      <circle cx="565" cy="300" r="10" fill="#ffd166"/>
+      <path d="M520 150q-22-38 0-72q22-34 0-68" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.9"/>
+      <path d="M555 150q-18-30 0-56q18-26 0-52" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+      <path d="M250 335h390M250 360h390" stroke="#6b5f4f" stroke-width="7"/>
+      <path d="M420 90q10-10 20 0t20 0" fill="none" stroke="#102a43" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="90" cy="350" r="8" fill="#ff8fa3"/>
+      <circle cx="112" cy="360" r="6" fill="#ffd166"/>
+      <circle cx="600" cy="350" r="8" fill="#ff8fa3"/>
     </svg>`;
 
   const MAP_SVG = `
-    <svg viewBox="0 0 640 400" role="img" aria-labelledby="mapTitle mapDesc">
-      <title id="mapTitle">A map of Florida with a railroad line</title>
-      <desc id="mapDesc">A stylized map of Florida with a dashed railroad line connecting Jacksonville in the north to Cypress Grove in the center.</desc>
-      <rect width="640" height="400" fill="#e9dcc3"/>
-      <path d="M150 90h320l50 70-10 70-40 60-50 40-70 20-100-30-60-65-35-100z" fill="#cdb694" stroke="#8b6b45" stroke-width="4" stroke-linejoin="round"/>
-      <text x="260" y="140" font-family="Atkinson Hyperlegible, sans-serif" font-size="24" font-weight="700" fill="#5b4632" text-anchor="middle">Florida</text>
-      <text x="545" y="190" font-family="Atkinson Hyperlegible, sans-serif" font-size="17" fill="#5b6b70" transform="rotate(75 545 190)">Atlantic Ocean</text>
-      <text x="75" y="260" font-family="Atkinson Hyperlegible, sans-serif" font-size="17" fill="#5b6b70" transform="rotate(-75 75 260)">Gulf of Mexico</text>
-      <path d="M170 180l160 40 140-40" fill="none" stroke="#9b4a3a" stroke-width="7" stroke-dasharray="12 10" stroke-linecap="round"/>
-      <circle cx="170" cy="180" r="9" fill="#2b4a5a"/>
-      <text x="185" y="185" font-family="Atkinson Hyperlegible, sans-serif" font-size="20" font-weight="700" fill="#17252f">Jacksonville</text>
-      <circle cx="330" cy="220" r="9" fill="#2b4a5a"/>
-      <text x="345" y="225" font-family="Atkinson Hyperlegible, sans-serif" font-size="20" font-weight="700" fill="#17252f">Cypress Grove</text>
-      <text x="250" y="205" font-family="Atkinson Hyperlegible, sans-serif" font-size="16" fill="#7a3b2f">Railroad</text>
-      <g transform="translate(560 320)">
-        <circle r="28" fill="#f6ecdb" stroke="#8b6b45" stroke-width="2"/>
-        <path d="M0-18 8 6 0 0-8 6z" fill="#b84b36"/>
-        <text y="42" text-anchor="middle" font-family="Atkinson Hyperlegible, sans-serif" font-size="14" fill="#17252f">N</text>
+    <svg viewBox="0 0 640 420" role="img" aria-labelledby="mapTitle mapDesc">
+      <title id="mapTitle">A bright map of Florida with a railroad line</title>
+      <desc id="mapDesc">A stylized map of Florida with a dashed coral railroad line connecting Jacksonville in the north to Cypress Grove in the center.</desc>
+      <rect width="640" height="420" fill="#8ed6f0"/>
+      <path d="M150 90h320l50 70-10 70-40 60-50 40-70 20-100-30-60-65-35-100z" fill="#b8e0a8" stroke="#102a43" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M180 130h220" stroke="#8bc34a" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+      <path d="M220 180q20 20 40 0M270 220q20 20 40 0" stroke="#6cc47a" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.8"/>
+      <text x="260" y="145" font-family="Atkinson Hyperlegible, sans-serif" font-size="26" font-weight="700" fill="#102a43" text-anchor="middle">Florida</text>
+      <text x="560" y="190" font-family="Atkinson Hyperlegible, sans-serif" font-size="17" fill="#102a43" transform="rotate(75 560 190)">Atlantic Ocean</text>
+      <text x="70" y="270" font-family="Atkinson Hyperlegible, sans-serif" font-size="17" fill="#102a43" transform="rotate(-75 70 270)">Gulf of Mexico</text>
+      <path d="M170 180l160 40 140-40" fill="none" stroke="#ef476f" stroke-width="8" stroke-dasharray="14 10" stroke-linecap="round"/>
+      <circle cx="170" cy="180" r="11" fill="#ffd166" stroke="#102a43" stroke-width="4"/>
+      <text x="188" y="185" font-family="Atkinson Hyperlegible, sans-serif" font-size="21" font-weight="700" fill="#102a43">Jacksonville</text>
+      <circle cx="330" cy="220" r="11" fill="#ffd166" stroke="#102a43" stroke-width="4"/>
+      <text x="348" y="225" font-family="Atkinson Hyperlegible, sans-serif" font-size="21" font-weight="700" fill="#102a43">Cypress Grove</text>
+      <text x="250" y="207" font-family="Atkinson Hyperlegible, sans-serif" font-size="17" font-weight="700" fill="#a12a45">Railroad</text>
+      <g transform="translate(560 330)">
+        <circle r="30" fill="#fff7e6" stroke="#102a43" stroke-width="3"/>
+        <path d="M0-20 10 8 0 0-10 8z" fill="#ef476f"/>
+        <text y="45" text-anchor="middle" font-family="Atkinson Hyperlegible, sans-serif" font-size="15" font-weight="700" fill="#102a43">N</text>
       </g>
       <g transform="translate(60 60)">
-        <rect width="100" height="10" fill="#f6ecdb" stroke="#8b6b45"/>
-        <path d="M0 0v10M50 0v10M100 0v10" stroke="#8b6b45"/>
-        <text x="0" y="-8" font-family="Atkinson Hyperlegible, sans-serif" font-size="14" fill="#17252f">0</text>
-        <text x="100" y="-8" text-anchor="end" font-family="Atkinson Hyperlegible, sans-serif" font-size="14" fill="#17252f">20 miles</text>
+        <rect width="110" height="12" fill="#fff7e6" stroke="#102a43" stroke-width="2"/>
+        <path d="M0 0v12M55 0v12M110 0v12" stroke="#102a43"/>
+        <text x="0" y="-10" font-family="Atkinson Hyperlegible, sans-serif" font-size="15" fill="#102a43">0</text>
+        <text x="110" y="-10" text-anchor="end" font-family="Atkinson Hyperlegible, sans-serif" font-size="15" fill="#102a43">20 miles</text>
+      </g>
+      <g transform="translate(470 60)">
+        <rect x="0" y="0" width="120" height="62" rx="8" fill="#fff7e6" stroke="#102a43" stroke-width="3"/>
+        <text x="12" y="22" font-family="Atkinson Hyperlegible, sans-serif" font-size="16" font-weight="700" fill="#102a43">Legend</text>
+        <line x1="14" y1="42" x2="44" y2="42" stroke="#ef476f" stroke-width="6" stroke-dasharray="6 5"/>
+        <circle cx="29" cy="58" r="6" fill="#ffd166" stroke="#102a43" stroke-width="2"/>
+        <text x="54" y="47" font-family="Atkinson Hyperlegible, sans-serif" font-size="14" fill="#102a43">Railroad</text>
+        <text x="54" y="63" font-family="Atkinson Hyperlegible, sans-serif" font-size="14" fill="#102a43">Town</text>
       </g>
     </svg>`;
 
   const MINI_TRAIN_SVG = `
-    <svg viewBox="0 0 120 80" role="img" aria-label="A steam train">
-      <rect x="10" y="25" width="80" height="35" rx="6" fill="#2f3b45"/>
-      <rect x="35" y="10" width="45" height="20" rx="4" fill="#3d4b56"/>
-      <path d="M60 25V10h20v15" fill="#3d4b56"/>
-      <circle cx="35" cy="65" r="12" fill="#1b252b"/>
-      <circle cx="85" cy="65" r="12" fill="#1b252b"/>
+    <svg viewBox="0 0 140 90" role="img" aria-label="A colorful steam train">
+      <rect x="8" y="30" width="85" height="40" rx="8" fill="#118ab2" stroke="#102a43" stroke-width="4"/>
+      <rect x="115" y="18" width="70" height="50" rx="8" fill="#ef476f" stroke="#102a43" stroke-width="4"/>
+      <rect x="130" y="28" width="40" height="24" rx="4" fill="#fff7e6" stroke="#102a43" stroke-width="2"/>
+      <path d="M115 30V12h28v18" fill="#c92f52" stroke="#102a43" stroke-width="3"/>
+      <circle cx="42" cy="75" r="14" fill="#102a43"/>
+      <circle cx="92" cy="75" r="14" fill="#102a43"/>
+      <circle cx="145" cy="75" r="14" fill="#102a43"/>
+      <circle cx="42" cy="75" r="5" fill="#ffd166"/>
+      <circle cx="92" cy="75" r="5" fill="#ffd166"/>
+      <circle cx="145" cy="75" r="5" fill="#ffd166"/>
     </svg>`;
 
   const SOURCES = [
@@ -524,6 +581,13 @@
             <p class="kicker">Exhibit sealed</p>
             <h2>The Cypress Grove Letter is ready</h2>
             <p class="lede">Lottie’s letter is in the museum case, with a label written by you. The Post Office has a new story to share.</p>
+          </div>
+          <div class="completion-seal" aria-hidden="true"><span>Exhibit<br>sealed</span></div>
+          <div class="badge-row" aria-label="Skills practiced">
+            <span class="badge">Primary source</span>
+            <span class="badge badge-teal">Map + photo</span>
+            <span class="badge badge-coral">My letter</span>
+            <span class="badge badge-purple">Museum label</span>
           </div>
           <div class="museum-case" style="margin-bottom:1.25rem;">
             <div class="museum-glass"></div>
