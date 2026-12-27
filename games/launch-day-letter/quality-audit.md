@@ -36,7 +36,7 @@ Vertical slice: second job in **The Chronical Post Office** series, set in Titus
 - Wrong source answer shows “Try again”; the correct retry shows “That’s right.”
 - Separate `localStorage` key: with Job 1 set to complete and Job 2's key cleared, Job 2 shows its own title and does not show Job 1's completion.
 - Phone viewport (390×844): the responsive CSS is inherited from Job 1, but the browser harness stayed desktop-sized in this pass, so a fresh 390px re-check is pending.
-- Live GitHub Pages build: pending deployment; verify after push.
+- Live GitHub Pages build: full flow completed with the rocket title art, Saturn V drawing, Florida map, letter, postal-plane delivery, completion seal, and four badges.
 
 ## Known limits
 
