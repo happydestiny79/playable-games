@@ -114,6 +114,8 @@ try {
     await clickButton(page, /Check my letter/);
     await waitText(page, /Your letter is ready\./);
     await clickButton(page, /Deliver the letter/);
+    await page.getByRole('heading', { name: /The letter is on its way/ }).first().waitFor({ state: 'visible', timeout: 10000 });
+    await clickButton(page, /Add the letter to the museum/);
 
     await page.locator('#label').waitFor({ state: 'visible', timeout: 10000 });
     await page.locator('#label').fill(label);
