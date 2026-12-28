@@ -1,6 +1,6 @@
 # Quality audit — The Launch Day Letter v0.1
 
-Vertical slice: second job in **The Chronical Post Office** series, set in Titusville, Florida, in 1969. Built and smoke-tested in a real browser at desktop. A fresh 390px re-check is pending because the browser harness stayed desktop-sized in this pass.
+Vertical slice: second job in **The Chronical Post Office** series, set in Titusville, Florida, in 1969. Built and smoke-tested in a real browser at desktop and at a 390×844 phone viewport via CI.
 
 ## Gates
 
@@ -35,9 +35,10 @@ Vertical slice: second job in **The Chronical Post Office** series, set in Titus
 - Local desktop flow passed: title, briefing, letter, three sources (letter, drawing, map), writing, delivery with a postal plane, museum, and completion; letter and label checks accepted; completion seal and four badges present; no horizontal overflow.
 - Wrong source answer shows “Try again”; the correct retry shows “That’s right.”
 - Separate `localStorage` key: with Job 1 set to complete and Job 2's key cleared, Job 2 shows its own title and does not show Job 1's completion.
-- Phone viewport (390×844): the responsive CSS is inherited from Job 1, but the browser harness stayed desktop-sized in this pass, so a fresh 390px re-check is pending.
+- Phone viewport (390×844): CI full-loop test at 390×844 @2x touch passed on branch and live; this is a browser viewport, not a hardware phone.
 - Live GitHub Pages build: full flow completed with the rocket title art, Saturn V drawing, Florida map, letter, postal-plane delivery, completion seal, and four badges.
+- CI full loop (Playwright, 2026-12-28): branch and live builds at 390×844 @2x touch and 1440×900, including a deliberate wrong answer and correct retry. Both viewports showed 4 completion badges and 0 console/page errors; title and completion screenshots were non-blank. Green run: https://github.com/happydestiny79/playable-games/actions/runs/52241093523 — screenshots: https://github.com/happydestiny79/playable-games/actions/runs/52241093523/artifacts/18027214595 (`shots`).
 
 ## Known limits
 
-No recorded audio, no real-device pass, no fresh 390px re-check after the build, no full screen-reader/accessibility audit, simple keyword/pattern writing checks, and duplicated job code across the two static game folders.
+No recorded audio, no real-device pass (the phone check is a 390×844 browser viewport), no full screen-reader/accessibility audit, simple keyword/pattern writing checks, and duplicated job code across the two static game folders.
