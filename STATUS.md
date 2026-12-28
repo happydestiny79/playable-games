@@ -19,10 +19,11 @@ _Updated: 2026-12-28 by Hermes_
 
 - Branch full loop: Playwright at 390×844 @2x touch and 1440×900, including a deliberate wrong answer and correct retry.
 - Live full loop: the same script against the live GitHub Pages URL.
-- Console/page errors: 0 expected; the workflow fails on any.
-- Screenshots: title and completion at both viewports; each must be non-blank (minimum 12 colors, >2% non-white).
-- CI run: pending — this PR's `Playtest gate` run.
-- Ready gate: live URL loads ✅; CI tests pending; full loop manual ✅ / CI pending.
+- Console/page errors: 0 observed on branch and live, phone and desktop; the workflow fails on any.
+- Screenshots: title and completion at both viewports; each is non-blank (minimum 12 colors, >2% non-white).
+- CI run: https://github.com/happydestiny79/playable-games/actions/runs/52241093523 (green; branch and live full loops).
+- Screenshots artifact: https://github.com/happydestiny79/playable-games/actions/runs/52241093523/artifacts/18027214595 (`shots`; branch + live; phone 390×844 @2x and desktop 1440×900; title + completion).
+- Ready gate: live URL loads ✅; CI tests ✅; full loop ✅.
 - Device: not device-tested yet; CI viewport tests only.
 
 ## Known bugs
