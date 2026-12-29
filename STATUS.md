@@ -1,40 +1,36 @@
-# Status — The Chronical Post Office series (Launch Day Letter)
+# Status — Game Launcher (playable-games)
 
-_Updated: 2026-12-28 by Hermes_
+_Updated: 2026-12-29 by Hermes_
 
 ## Live URL
 
 - Launcher: https://happydestiny79.github.io/playable-games/
-- Job 2 (this slice): https://happydestiny79.github.io/playable-games/games/launch-day-letter/
-- Job 1 (stable): https://happydestiny79.github.io/playable-games/games/time-post-office/
+- Job 2 standalone: https://happydestiny79.github.io/launch-day-letter/
+- Job 1: https://happydestiny79.github.io/playable-games/games/time-post-office/
 - Source of truth: `main`; this file is updated in the same PR as the change.
 
 ## What's playable
 
-- Job 2 full loop: title → letter → three sources → letter → delivery → museum label → sealed exhibit, with four badges and teacher notes.
-- Job 1 full loop: same core loop in the 1889 Florida railroad setting.
+- Job 1 full loop: 1889 Florida railroad job, in the launcher subfolder.
+- Job 2 now lives in its own repo; the launcher card points to the standalone live URL and the old `games/launch-day-letter/` folder is removed in this PR.
+- Other launcher games remain playable from their cards.
 - Not playable yet: unified job picker/content-pack engine; third job; teacher dashboard; recorded audio.
 
 ## Test results
 
-- Branch full loop: Playwright at 390×844 @2x touch and 1440×900, including a deliberate wrong answer and correct retry.
-- Live full loop: the same script against the live GitHub Pages URL.
-- Console/page errors: 0 observed on branch and live, phone and desktop; the workflow fails on any.
-- Screenshots: title and completion at both viewports; each is non-blank (minimum 12 colors, >2% non-white).
-- CI run: https://github.com/happydestiny79/playable-games/actions/runs/52241093523 (green; branch and live full loops).
-- Screenshots artifact: https://github.com/happydestiny79/playable-games/actions/runs/52241093523/artifacts/18027214595 (`shots`; branch + live; phone 390×844 @2x and desktop 1440×900; title + completion).
-- Ready gate: live URL loads ✅; CI tests ✅; full loop ✅.
+- Launcher card: this PR updates the title to "The Launch Day Letter" and the href to the standalone live URL; verify the live hub with a cache-busting query after merge.
+- Game gate: the standalone `launch-day-letter` repo is green — run 52451751101, branch + live full loops at 390×844 @2x and 1440×900, 4 badges, 0 console errors, non-blank screenshots.
+- The old playable-games full-loop CI slice is retired; the game now has its own gate in `launch-day-letter`.
+- Ready gate: not applicable to the launcher hub; the standalone game is ready (see its STATUS/issue).
 - Device: not device-tested yet; CI viewport tests only.
 
 ## Known bugs
 
-- No real-device pass; the phone check is a 390×844 browser viewport, not a hardware phone.
-- No recorded audio or music; read-aloud is browser speech synthesis.
-- No full screen-reader/accessibility audit.
-- Writing checks are keyword/pattern checks, not teacher-reviewed.
-- Job code is duplicated between Job 1 and Job 2; no shared engine/content pack.
-- The launcher card displays the Job 2 slug (`launch-day-letter`) as its title; the game page itself has the correct title.
+- No real-device pass for the launcher/hub; phone checks are browser viewports if tested.
+- No recorded audio/music for the hub; game read-aloud is browser speech synthesis.
+- No full screen-reader/accessibility audit for the hub.
+- The launcher has no unified job picker/content-pack engine; jobs are separate folders/repos.
 
 ## Next step
 
-Review and merge this PR, then use the `Ready for playtest` issue for the first real phone/tablet pass; after that, build the shared content-pack engine and Job 3.
+After this PR merges and the live hub card is verified, keep the standalone `Ready for playtest` issue as the playtest queue; the next content slice is the shared engine/Job 3.

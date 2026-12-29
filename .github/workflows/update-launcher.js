@@ -19,6 +19,9 @@ async function main() {
   for (const repo of repos) {
     if (existing.includes(`games/${repo.name}/`)) continue;
 
+    // Standalone Pages repo: the manual launcher card points at the live URL.
+    if (repo.name === 'launch-day-letter') continue;
+
     const isGame = keywords.some(k =>
       repo.name.toLowerCase().includes(k) ||
       (repo.description && repo.description.toLowerCase().includes(k))
